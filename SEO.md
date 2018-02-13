@@ -54,4 +54,3 @@ When sharing a page it pulls info from these social meta tags
     - If they come from 1 domain (homepage), then navigate to spanish site due to preferred language. They might be treated as a separate session
     - Validate correct protocol on google http/HTTPS
     - Make sure dev/staging are not indexed
-    - 
