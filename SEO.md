@@ -1,4 +1,4 @@
-# SEO
+# General
 
 ## Domain Authority
 - Get backlinks from authoritative services
